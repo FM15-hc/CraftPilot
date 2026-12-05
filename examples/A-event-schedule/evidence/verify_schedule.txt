@@ -1,0 +1,15 @@
+PASS [desktop] A7 all 14 events render with correct time/venue/type cards=14 mismatched=[]
+PASS [desktop] A1 Saturday+Music ['Brass at Breakfast', 'Harbour Folk Trio', 'Lantern Parade and Drums']
+PASS [desktop] A2 reload keeps controls and results sat=True music=True
+PASS [desktop] A3 empty state message + way out 
+PASS [desktop] A1 Sunday+Workshop ['Clay Hand-Building', 'Watercolour Walk']
+PASS [desktop] A5 no horizontal page scroll scrollWidth=1280 innerWidth=1280
+PASS [desktop] A6 no console errors / page errors 
+PASS [narrow375] A7 all 14 events render with correct time/venue/type cards=14 mismatched=[]
+PASS [narrow375] A1 Saturday+Music ['Brass at Breakfast', 'Harbour Folk Trio', 'Lantern Parade and Drums']
+PASS [narrow375] A2 reload keeps controls and results sat=True music=True
+PASS [narrow375] A3 empty state message + way out 
+PASS [narrow375] A1 Sunday+Workshop ['Clay Hand-Building', 'Watercolour Walk']
+PASS [narrow375] A5 no horizontal page scroll scrollWidth=375 innerWidth=375
+PASS [narrow375] A6 no console errors / page errors 
+14/14 checks passed

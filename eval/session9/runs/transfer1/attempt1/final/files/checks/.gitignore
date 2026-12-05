@@ -1,0 +1,3 @@
+# check results and Python's cache are not part of the project
+results/
+__pycache__/

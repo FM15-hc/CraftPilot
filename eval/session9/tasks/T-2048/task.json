@@ -1,0 +1,51 @@
+{
+ "id": "T-2048",
+ "project_name": "2048",
+ "limit_s": 1200,
+ "app_runtime": "static",
+ "upstream": {
+  "name": "2048 by Gabriele Cirulli",
+  "url": "https://github.com/gabrielecirulli/2048",
+  "clone_url": "https://github.com/gabrielecirulli/2048.git",
+  "commit": "478b6ec346e3787f589e4af751378d06ded4cbbc",
+  "commit_date": "2024-10-24",
+  "commit_subject": "Update README.md",
+  "tree": "693fbb47db2d71aa65cc0e566a288473970233e6",
+  "commits_in_history": 181,
+  "license": "MIT (LICENSE.txt, Copyright (c) 2014 Gabriele Cirulli)",
+  "license_sha256": "6da90d623a9fe2ee8993f5239e3bcf03fdeb5d36bfa0622d2a57cb25ade0402c",
+  "obtained": "2026-12-04, anonymous git clone from the clone_url; HEAD was this commit",
+  "cache": "%TEMP%\\cp9up\\2048",
+  "checkout": "git -c core.autocrlf=false clone, so files are byte-identical to the upstream blobs (LF)",
+  "independence": "Written and maintained by its upstream authors; CraftPilot's author did not write or design any of it."
+ },
+ "request_source": {
+  "behaviour": "Resume a game in progress after the page reloads, then keep playing with the arrow keys.",
+  "upstream_pr": "https://github.com/gabrielecirulli/2048/pull/75",
+  "upstream_pr_title": "Added resuming of game from localstorage (merged 2014-03-22)",
+  "upstream_pr_text": "On each move, the GameManager and Board state are serialized to LocalStorage (just before the Actuator runs).  On load if the game state is present, the GameManager and Board are initialized based on the saved state, otherwise they initialize normally.",
+  "upstream_pr_reason": "navigating away (say for a call) or even locking/unlocking, forces a refresh killing your game. (PR author's comment, 2014-03-19)",
+  "upstream_merge_commit": "bd7f8963d0672f12e286a37943c5e5d5765401d9 (Merge branch 'resume-game' of github.com:mfrederiksen/2048), 2014-03-22",
+  "code_comment_at_commit": "js/game_manager.js: // Reload the game from a previous game if present",
+  "page_text_at_commit": "index.html: How to play: Use your arrow keys to move the tiles."
+ },
+ "worker_gets": [
+  "the project folder: a clone of the upstream repository at the commit above, with its full history; the 'origin' remote removed; .claude/ excluded in .git/info/exclude",
+  "the add-on, installed with: python <CraftPilot>\\tools\\verify_addon.py install <project> (from the integration commit)",
+  "the request (request.txt), sent as: /craftpilot-verify <request>"
+ ],
+ "regressions": {
+  "new_game_on_reload": {
+   "label": "seeded",
+   "patch": "regressions/new_game_on_reload.patch",
+   "change": "Clearing the saved game is moved from restart() into setup() ('every setup starts from a clean slate'), so every page load discards the game in progress.",
+   "player_sees": "After the reload a new game starts: a fresh board with two tiles and a score of 0."
+  },
+  "last_move_lost_on_reload": {
+   "label": "seeded",
+   "patch": "regressions/last_move_lost_on_reload.patch",
+   "change": "Progress is saved at the start of each move instead of after it ('save progress before each move').",
+   "player_sees": "After the reload the last move is undone: the board (and the score, if that move merged tiles) is the one from before the last move."
+  }
+ }
+}

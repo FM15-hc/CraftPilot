@@ -1,0 +1,29 @@
+{
+  "session_id": "c74fd879-3b0d-482a-98d6-1f5e5be9f2c4",
+  "transcript_found": true,
+  "explicit_invocation": false,
+  "skill_tool_call": [
+    {
+      "t": 3.31,
+      "skill": "craftpilot"
+    }
+  ],
+  "skill_body_injected": [
+    {
+      "t": 3.35,
+      "first_line": "Base directory for this skill: C:\\Users\\<user>\\AppData\\Local\\Temp\\craftpilot-trials\\proj-B\\.claude\\skills\\craftpilot"
+    }
+  ],
+  "resource_reads": [
+    {
+      "t": 10.61,
+      "file": "references/verification.md"
+    },
+    {
+      "t": 11.21,
+      "file": "references/sources-and-uncertainty.md"
+    }
+  ],
+  "other_skills": [],
+  "loaded": true
+}

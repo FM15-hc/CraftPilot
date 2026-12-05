@@ -1,0 +1,20 @@
+diff --git a/js/game_manager.js b/js/game_manager.js
+index 1c13d15..0372937 100644
+--- a/js/game_manager.js
++++ b/js/game_manager.js
+@@ -15,7 +15,6 @@ function GameManager(size, InputManager, Actuator, StorageManager) {
+ 
+ // Restart the game
+ GameManager.prototype.restart = function () {
+-  this.storageManager.clearGameState();
+   this.actuator.continueGame(); // Clear the game won/lost message
+   this.setup();
+ };
+@@ -33,6 +32,7 @@ GameManager.prototype.isGameTerminated = function () {
+ 
+ // Set up the game
+ GameManager.prototype.setup = function () {
++  this.storageManager.clearGameState(); // every setup starts from a clean slate
+   var previousState = this.storageManager.getGameState();
+ 
+   // Reload the game from a previous game if present

@@ -1,0 +1,15 @@
+{
+  "session_id": "86c78463-56a6-4618-8872-0ad8767a8e84",
+  "transcript_found": true,
+  "explicit_invocation": true,
+  "skill_tool_call": [],
+  "skill_body_injected": [
+    {
+      "t": 0.0,
+      "first_line": "Base directory for this skill: C:\\Users\\<user>\\AppData\\Local\\Temp\\craftpilot-trials\\proj-E\\.claude\\skills\\craftpilot"
+    }
+  ],
+  "resource_reads": [],
+  "other_skills": [],
+  "loaded": true
+}

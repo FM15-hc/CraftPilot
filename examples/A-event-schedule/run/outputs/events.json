@@ -1,0 +1,20 @@
+{
+  "festival": "Lantern Lane Arts Weekend",
+  "dates": { "Saturday": "2027-05-15", "Sunday": "2027-05-16" },
+  "events": [
+    { "id": "E01", "day": "Saturday", "start": "10:00", "end": "11:00", "title": "Paper Lantern Making", "type": "Family", "venue": "Courtyard", "description": "Fold and decorate a lantern to carry in Saturday night's parade. All materials provided." },
+    { "id": "E02", "day": "Saturday", "start": "11:30", "end": "12:30", "title": "Brass at Breakfast", "type": "Music", "venue": "Bandstand", "description": "The Mill Street Brass Band plays marches and film themes." },
+    { "id": "E03", "day": "Saturday", "start": "13:00", "end": "14:00", "title": "Murals of the Old Mill", "type": "Talk", "venue": "Library Hall", "description": "Local historian Dana Price on the painted walls of Lantern Lane." },
+    { "id": "E04", "day": "Saturday", "start": "14:30", "end": "16:00", "title": "Lino Printing for Beginners", "type": "Workshop", "venue": "Library Hall", "description": "Carve and print your own postcard. Ages 12 and up." },
+    { "id": "E05", "day": "Saturday", "start": "16:00", "end": "17:00", "title": "Harbour Folk Trio", "type": "Music", "venue": "Bandstand", "description": "Fiddle, guitar and three-part harmony." },
+    { "id": "E06", "day": "Saturday", "start": "18:00", "end": "18:45", "title": "Shadow Puppets: The Fox and the Lantern", "type": "Theatre", "venue": "Courtyard", "description": "A shadow-puppet fable for all ages." },
+    { "id": "E07", "day": "Saturday", "start": "20:00", "end": "21:00", "title": "Lantern Parade and Drums", "type": "Music", "venue": "Courtyard", "description": "Bring your lantern and follow the drummers down the lane." },
+    { "id": "E08", "day": "Sunday", "start": "10:00", "end": "12:00", "title": "Watercolour Walk", "type": "Workshop", "venue": "Courtyard", "description": "Sketch the lane in watercolour with illustrator Sam Okoye." },
+    { "id": "E09", "day": "Sunday", "start": "11:00", "end": "11:45", "title": "Story Circle", "type": "Family", "venue": "Library Hall", "description": "Picture-book readings for under-sevens and their grown-ups." },
+    { "id": "E10", "day": "Sunday", "start": "12:30", "end": "13:15", "title": "Choir of St Brendan's", "type": "Music", "venue": "Bandstand", "description": "A community choir sings songs of the sea." },
+    { "id": "E11", "day": "Sunday", "start": "14:00", "end": "15:00", "title": "Making a Living from Craft", "type": "Talk", "venue": "Library Hall", "description": "Three makers talk honestly about money, time and selling online." },
+    { "id": "E12", "day": "Sunday", "start": "15:30", "end": "16:30", "title": "Two-Hander in the Square", "type": "Theatre", "venue": "Bandstand", "description": "A short comedy about two neighbours and one parking space." },
+    { "id": "E13", "day": "Sunday", "start": "17:00", "end": "18:30", "title": "Clay Hand-Building", "type": "Workshop", "venue": "Library Hall", "description": "Make a small pinch pot to take home. Aprons provided." },
+    { "id": "E14", "day": "Sunday", "start": "19:00", "end": "21:00", "title": "Closing Ceilidh", "type": "Music", "venue": "Courtyard", "description": "A caller teaches every dance. No partner needed." }
+  ]
+}

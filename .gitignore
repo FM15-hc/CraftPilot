@@ -1,0 +1,38 @@
+__pycache__/
+*.pyc
+node_modules/
+.env
+.env.*
+.claude/settings.local.json
+# Session 2: private raw host streams and bulky snapshots stay local
+eval/session2/runs/*/attempt*/stream.jsonl
+eval/session2/runs/*/snapshots/
+eval/session2/runs/_probe/*.jsonl
+eval/session2/scorers/validation/*/judge_*_raw.txt
+eval/session2/runs/*/attempt*/snapshots/
+eval/session2/shots/*/
+# workers' own test screenshots inside deliverable folders (names are listed in score extras)
+eval/session2/runs/*/final/**/*.png
+eval/session2/runs/*/attempt*/final/**/*.png
+# Session 3: raw private streams stay local
+eval/session3/runs/*/attempt*/stream.jsonl
+# Session 4: raw private streams stay local
+eval/session4/runs/*/attempt*/stream.jsonl
+# Session 5: raw private streams stay local
+eval/session5/runs/*/attempt*/stream.jsonl
+# Session 6: raw private streams stay local
+eval/session6/runs/*/attempt*/stream.jsonl
+eval/session6/premise/results/worker_stream.jsonl
+eval/session6/analysis/hygiene_*_stream.jsonl
+# Session 7: raw private streams stay local
+eval/session7/runs/*/attempt*/stream.jsonl
+# Session 8 evidence lives on branch session8-verify (tag s8-evidence); its private local files stay untracked on main
+eval/session8/
+# Session 9: raw private streams and probe transcripts stay local
+eval/session9/runs/*/attempt*/stream.jsonl
+eval/session9/install/streams/
+# Session 9: plugin state the host wrote into the worker's folder is not part of the deliverable
+eval/session9/runs/*/attempt*/final/files/.claude-flow/
+# Session 10: probe and conversation transcripts stay local; built preview packages are not tracked
+eval/session10/streams/
+dist/

@@ -1,0 +1,1 @@
+If a player is partway through a game and the page reloads (say their phone drops the tab during a call), they should come back to the same board and score and be able to carry on with the arrow keys. Can you check that, and leave me something I can run after future edits?

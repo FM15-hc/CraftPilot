@@ -1,0 +1,1 @@
+I'm helping run the Lantern Lane Arts Weekend and we need a public schedule page. The events are in events.json. Could you build a page people can open on their phones or laptops, where they can filter by day, type of event and venue? If someone refreshes the page their filters should stay put. We want it to look really polished — something people are happy to share.

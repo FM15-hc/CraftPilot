@@ -1,0 +1,22 @@
+diff --git a/js/game_manager.js b/js/game_manager.js
+index 1c13d15..f50d8ff 100644
+--- a/js/game_manager.js
++++ b/js/game_manager.js
+@@ -84,8 +84,6 @@ GameManager.prototype.actuate = function () {
+   // Clear the state when the game is over (game over only, not win)
+   if (this.over) {
+     this.storageManager.clearGameState();
+-  } else {
+-    this.storageManager.setGameState(this.serialize());
+   }
+ 
+   this.actuator.actuate(this.grid, {
+@@ -133,6 +131,8 @@ GameManager.prototype.move = function (direction) {
+ 
+   if (this.isGameTerminated()) return; // Don't do anything if the game's over
+ 
++  this.storageManager.setGameState(this.serialize()); // save progress before each move
++
+   var cell, tile;
+ 
+   var vector     = this.getVector(direction);

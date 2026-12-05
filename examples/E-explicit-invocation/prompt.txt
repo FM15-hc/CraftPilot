@@ -1,0 +1,1 @@
+/craftpilot How many weekdays (Monday to Friday) are there in February 2027?

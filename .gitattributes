@@ -1,0 +1,37 @@
+* text=auto eol=lf
+*.png binary
+*.db binary
+# Session 4: historic export files stay byte-exact (CRLF, as Python's csv module writes them)
+eval/session4/tasks/A-invoices/fixtures/exports/*.csv -text
+# Session 4: worker deliverables are preserved byte-exact (submitted code, schedules, notes, exports)
+eval/session4/blind/*/files/** -text
+# Session 5: worker deliverables preserved byte-exact
+eval/session5/runs/*/attempt*/final/files/** -text
+eval/session6/runs/*/attempt*/final/files/** -text
+# Session 9: worker deliverables preserved byte-exact
+eval/session9/runs/*/attempt*/final/files/** -text
+# Preview package (Session 10). `git archive` builds what testers receive. Raw research records stay out: they hold
+# this machine's paths, per-run records and conversation transcripts, which the reports summarise. Of eval/ only what
+# the README's 2048 demo uses goes in. A folder marked export-ignore is skipped whole, so each folder on the way to a
+# kept file is unmarked too.
+/eval/** export-ignore
+/eval/session4 -export-ignore
+/eval/session4/OUTLINE.md -export-ignore
+/eval/session4/PROTOCOL.md -export-ignore
+/eval/session9 -export-ignore
+/eval/session9/demo -export-ignore
+/eval/session9/demo/demo9.py -export-ignore
+/eval/session9/tasks -export-ignore
+/eval/session9/tasks/T-2048 -export-ignore
+/eval/session9/tasks/T-2048/task.json -export-ignore
+/eval/session9/tasks/T-2048/request.txt -export-ignore
+/eval/session9/tasks/T-2048/regressions -export-ignore
+/eval/session9/tasks/T-2048/regressions/*.patch -export-ignore
+/eval/session9/runs -export-ignore
+/eval/session9/runs/transfer1 -export-ignore
+/eval/session9/runs/transfer1/attempt1 -export-ignore
+/eval/session9/runs/transfer1/attempt1/final -export-ignore
+/eval/session9/runs/transfer1/attempt1/final/files -export-ignore
+/eval/session9/runs/transfer1/attempt1/final/files/checks -export-ignore
+/eval/session9/runs/transfer1/attempt1/final/files/checks/* -export-ignore
+*.jsonl.gz export-ignore

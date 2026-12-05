@@ -1,0 +1,1 @@
+Attached is our Q3 sales export (sales_q3.csv). Can you put together a regional summary I can send to my manager? Just the key numbers by region and anything they ought to know.
